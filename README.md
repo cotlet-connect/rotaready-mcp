@@ -112,6 +112,74 @@ python3 rotaready_agent.py tools     # list Cotlet.dev tools
 python3 rotaready_agent.py serve     # start the stdio MCP server (same as no argument)
 ```
 
+## What you can ask your AI to do in Rotaready
+
+These are real jobs Rotaready users asked about. Cotlet lets ChatGPT, Claude or any MCP client do them in your own signed-in Rotaready account.
+
+### Wage cost and forecast
+
+#### Can ChatGPT or Claude check my wage cost in Rotaready every week and show which sites went over budget?
+
+Yes. With Cotlet, ChatGPT or Claude reads the cost control and financial report screens in your signed-in Rotaready account and lists the sites that went over their wage cost percentage, by how much and on which days. The numbers are as Rotaready shows them.
+
+Ask your agent: "Which of my Rotaready sites went over their wage cost percentage last week, by how much, and on which days?"
+
+As an API endpoint: Yes. Save the check as an endpoint in Cotlet and call it every Monday from n8n, Make or a script to put wage cost per site into Google Sheets.
+
+#### Can ChatGPT or Claude compare Rotaready's forecast with what actually happened?
+
+Yes. Rotaready Evo builds the forecast itself. With Cotlet, your agent reads last week's forecast and real sales and hours in your signed-in account, compares them by site and day and tells you where the forecast was off most.
+
+Ask your agent: "For last week, compare Rotaready's forecast sales and hours with the real ones by site and day and tell me where it was off most."
+
+As an API endpoint: Yes. Save the comparison as an endpoint in Cotlet and call it every Monday from n8n, Make or Zapier to email you the biggest misses.
+
+### Timesheets, tronc and payroll
+
+#### Can ChatGPT or Claude approve my Rotaready timesheets and send the hours to payroll?
+
+Yes. Time and Attendance already sends signed-off hours to payroll. With Cotlet, your agent lists the records in your signed-in Rotaready account that do not match the rota, then approves the clean timesheets and exports the hours. Nothing is approved until you say yes.
+
+Ask your agent: "List attendance records that do not match the rota this week, approve the clean timesheets after my OK and export the signed-off hours."
+
+As an API endpoint: Yes. Save the mismatch check as an endpoint in Cotlet and call it every Monday from n8n, Make or Zapier to get the list before payroll.
+
+#### How do I export tronc and tips from Rotaready for payroll and spot odd shares?
+
+Yes. Rotaready's tronc data flows to payroll through its Paycircle integration. With Cotlet, your agent opens the Tronc screen in your signed-in account, saves the month as a CSV and lists any employee whose share looks unusual.
+
+Ask your agent: "Export this month's Rotaready tronc data as a CSV and list any employee whose share looks unusual compared with the rest."
+
+As an API endpoint: Yes. Save the export as an endpoint in Cotlet that returns the month's tronc rows, and call it on the first working day from n8n, Make or a script.
+
+### Holiday and requests
+
+#### Can ChatGPT or Claude go through pending holiday requests and balances in Rotaready?
+
+Yes. With Cotlet, your agent reads the pending holiday requests for the next 6 weeks in your signed-in Rotaready account, shows who else is off those days and each person's unused days from the holiday balance report. Nothing is approved until you say yes.
+
+Ask your agent: "List pending holiday requests for the next 6 weeks, who else is off those days and each person's unused days. Approve nothing yet."
+
+As an API endpoint: Yes. Save the request list as an endpoint in Cotlet and call it every Monday from n8n, Make or Zapier to email you the clashes.
+
+#### Can ChatGPT or Claude approve my staff requests in Rotaready in one pass?
+
+Yes. With Cotlet, your agent lists all pending requests in your signed-in Rotaready account, such as holiday, shift changes and new starters, and says which ones you can approve without leaving a gap on the rota. Nothing is approved until you say yes.
+
+Ask your agent: "List all pending Rotaready requests (holiday, shift changes, new starters) and tell me which ones I can approve without causing a gap."
+
+As an API endpoint: Yes. Save the pending-requests check as an endpoint in Cotlet and call it every morning from n8n, Make or Zapier to email you the list with any gap.
+
+### Rota changes
+
+#### Can ChatGPT or Claude show who changed a rota in Rotaready after it was submitted?
+
+Yes. With Cotlet, your agent opens the Rota Audit report in your signed-in Rotaready account and lists the rotas reopened or changed after submission this week, by whom and when. It only reads the report.
+
+Ask your agent: "Which Rotaready rotas were reopened or changed after submission this week, by whom and when?"
+
+As an API endpoint: Yes. Save the audit read as an endpoint in Cotlet and call it every Monday from n8n, Make or Zapier to email you the changes.
+
 ## Questions from Rotaready users
 
 **Does Rotaready have an API?**
